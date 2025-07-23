@@ -1,4 +1,4 @@
-import gym
+import gymnasium as gym
 import torch
 import numpy as np
 from ppo import PPO
@@ -6,7 +6,7 @@ from grpo import GRPO
 import time
 
 # 创建环境
-env = gym.make('LunarLander-v2', render_mode='human')
+env = gym.make('LunarLander-v3', render_mode='human')
 state_dim = env.observation_space.shape[0]  # 8维状态空间
 action_dim = env.action_space.n  # 4维动作空间
 
@@ -36,7 +36,7 @@ max_steps = 1000  # 每局最多1000步
 # 统计数据
 episode_rewards = []
 
-print("\n开始测试 LunarLander-v2 环境...")
+print("\n开始测试 LunarLander-v3 环境...")
 print(f"状态空间维度: {state_dim}")
 print(f"动作空间维度: {action_dim}")
 print("动作含义: 0=不动, 1=主引擎, 2=左引擎, 3=右引擎")

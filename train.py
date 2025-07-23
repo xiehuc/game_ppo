@@ -1,4 +1,4 @@
-import gym
+import gymnasium as gym
 import numpy as np
 import torch
 from ppo import PPO
@@ -6,7 +6,7 @@ from grpo import GRPO
 import matplotlib.pyplot as plt
 
 # 创建环境
-env = gym.make('LunarLander-v2')
+env = gym.make('LunarLander-v3')
 state_dim = env.observation_space.shape[0]  # 8维状态空间
 action_dim = env.action_space.n  # 4维动作空间
 
@@ -72,7 +72,7 @@ for episode in range(episodes):
 # 绘制训练曲线
 plt.figure(figsize=(10, 5))
 plt.plot(episode_rewards)
-plt.title('Training Progress - LunarLander-v2')
+plt.title('Training Progress - LunarLander-v3')
 plt.xlabel('Episode')
 plt.ylabel('Reward')
 plt.savefig('training_curve.png')

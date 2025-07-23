@@ -1,6 +1,5 @@
 torch
-gym
+gymnasium[box2d]
 numpy
 matplotlib
 pygame>=2.5.0
-box2d-py
